@@ -21,7 +21,7 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
-
+```
  // gedit basic_gates.v
 
 module basic_gates (
@@ -37,9 +37,9 @@ module basic_gates (
     assign y_not = ~a;      // NOT gate (inverter)
 
 endmodule
-
+```
 # **Test Bench Program**
-
+```
 module tb2;
 
     reg a, b;
@@ -72,7 +72,7 @@ module tb2;
     end
 
 endmodule
-
+```
 
 
 
@@ -128,7 +128,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 Output
 # OUTPUT
 
-<img width="1907" height="1072" alt="Screenshot 2026-11-20 123058" src="https://github.com/user-attachments/assets/5a56a0f6-6950-4676-9bb2-c9098d158aa5" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 8 50 09 PM" src="https://github.com/user-attachments/assets/c403471e-e497-464e-b0e3-0b511e2cb1ba" />
 
 
  
